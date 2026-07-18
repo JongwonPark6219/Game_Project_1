@@ -1,19 +1,30 @@
-# Obstacle Avoidance Game
+# Game Hub
 
-A simple 2D browser game built with Phaser 3 and Vite. Move left and right, jump over obstacles, and survive as long as you can.
+A browser-based game collection built with **Phaser 3** and **Vite**. Launch the app to open a start menu, then pick a game to play.
 
-## Controls
+## Games
 
-| Key | Action |
-|-----|--------|
-| A / Left Arrow | Move left |
-| D / Right Arrow | Move right |
-| Space / Up Arrow | Jump |
-| R | Restart (game over screen) |
+| Game | Description |
+|------|-------------|
+| **Obstacle Avoidance** | Run, jump, and dodge goblins. Survive as long as you can. |
+| **Snake** | Eat food, grow longer, and avoid walls and your own tail. |
 
-## Getting started
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) 18 or later (includes npm)
+
+Check your install:
 
 ```bash
+node --version
+npm --version
+```
+
+## Quick start
+
+```bash
+git clone https://github.com/JongwonPark6219/Game_Project_1.git
+cd Game_Project_1
 npm install
 npm run dev
 ```
@@ -36,6 +47,32 @@ To fix PowerShell permanently for your user account (run once):
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ```
 
+## Controls
+
+### Menu
+
+- Click a game card to start playing.
+
+### Obstacle Avoidance
+
+| Key | Action |
+|-----|--------|
+| A / Left Arrow | Move left |
+| D / Right Arrow | Move right |
+| Space / Up Arrow | Jump |
+| Esc | Return to main menu |
+| R | Replay (game over screen) |
+| M | Main menu (game over screen) |
+
+### Snake
+
+| Key | Action |
+|-----|--------|
+| Arrow keys / WASD | Change direction |
+| Esc | Return to main menu |
+| R | Replay (game over screen) |
+| M | Main menu (game over screen) |
+
 ## Build for production
 
 ```bash
@@ -43,6 +80,20 @@ npm run build
 npm run preview
 ```
 
-## How to play
+The built files are output to the `dist/` folder.
 
-Obstacles spawn from the right and move toward you. Jump over them or dodge by moving left and right. Each second you survive adds 1 point. Hit an obstacle and it's game over — press **R** or click **Play Again** to try again.
+## Project structure
+
+```
+src/
+├── config/          # Game settings and game list
+├── entities/        # Obstacle Avoidance characters
+├── scenes/          # Phaser scenes (menu, games, game over)
+└── main.js          # App entry point
+```
+
+## Tech stack
+
+- Phaser 3 — 2D game engine
+- Vite — dev server and bundler
+- Vanilla JavaScript
